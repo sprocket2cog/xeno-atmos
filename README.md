@@ -1,2 +1,2 @@
 # xeno-atmos
-Weather oak for Macrodroid notification tts v1.2
+Weather oak for Macrodroid notification tts v1.3
